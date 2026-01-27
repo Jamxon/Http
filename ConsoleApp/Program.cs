@@ -18,7 +18,7 @@ Task.Run(async () =>
     while (count < 100)
     {
         await tarteebService.GetApiAsync();
-        
+        await tarteebService.ReadFileAsync();
         await Task.Delay(5000);
         count++;
     }

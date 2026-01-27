@@ -7,5 +7,6 @@ namespace ConsoleApp.Services.Tarteeb
     internal interface ITarteebApiService
     {
         Task GetApiAsync();
+        Task ReadFileAsync();
     }
 }
